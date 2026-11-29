@@ -15,7 +15,7 @@ import os
 import re
 
 
-QUIZ_DIR = "quiz"
+QUIZ_DIR = os.path.join("public", "quiz")
 OUTPUT   = os.path.join(QUIZ_DIR, "manifest.json")
 
 # Words that should be fully uppercased regardless of .title() output.
