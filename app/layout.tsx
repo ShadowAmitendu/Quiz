@@ -12,10 +12,16 @@ const jetbrainsMono = JetBrains_Mono({
   variable: "--font-mono",
 });
 
+const BASE = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
+
 export const metadata: Metadata = {
   title: "MCQ Quiz — Interactive Study & Practice",
   description:
     "Practice computer science, Java, networking, CRM, UNIX, and career planning MCQs with timed, hardcore, and focus-locked quiz modes.",
+  icons: {
+    icon: `${BASE}/favicon.svg`,
+    shortcut: `${BASE}/favicon.svg`,
+  },
 };
 
 export default function RootLayout({
